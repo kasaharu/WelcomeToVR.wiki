@@ -10,3 +10,8 @@ $ react-vr init WelcomeToVR
 $ cd WelcomeToVR
 $ yarn
 ```
+
+## 使われているライブラリ
+
+* three.js : JavaScript 3D Library
+* 
